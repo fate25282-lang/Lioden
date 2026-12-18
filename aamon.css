@@ -2,7 +2,7 @@
    ТЕМА: AAMON (Чёрно-огненная + тёмный изумруд)
    ========================================= */
 
-@import url('https://googleapis.com');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;600&display=swap');
 
 :root {
     --bg-dark: #090808;
@@ -252,6 +252,26 @@ button:hover, input[type="submit"]:hover, .btn:hover {
     font-style: italic;
     font-size: 12px;
     margin-top: 8px;
+}
+
+/* ПЛАШКИ ДИНАСТИЙ И КНОПКИ ВНИЗУ ПРАЙДА */
+.dynasty, .feature, .box {
+    background: linear-gradient(145deg, rgba(24, 14, 11, 0.95), rgba(13, 22, 18, 0.95)) !important;
+    border: 1px solid #2d5a43 !important;
+    border-radius: 6px !important;
+    color: #e6dfd8 !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6) !important;
+    transition: 0.25s ease !important;
+}
+
+.dynasty:hover, .feature:hover {
+    border-color: #ff6a2b !important;
+    box-shadow: 0 0 12px rgba(217, 65, 17, 0.4) !important;
+}
+
+.dynasty h3, .feature h3, .dynasty a, .feature a {
+    color: #ff6a2b !important;
+    text-shadow: 0 0 8px rgba(217, 65, 17, 0.4) !important;
 }
 
 ::-webkit-scrollbar {
