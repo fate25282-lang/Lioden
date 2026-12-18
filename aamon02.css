@@ -267,3 +267,35 @@ button:hover, input[type="submit"]:hover, .btn:hover {
     font-size: 12px;
     margin-top: 8px;
 }
+
+/* ДОБИВАЕМ МЯТНЫЕ ПЛАШКИ И КНОПКИ ВНИЗУ */
+table td, table th, table tr,
+.den-feature, .den-feature a, .den-feature div,
+div[class*="feature"], a[class*="feature"],
+div[class*="dynasty"], a[class*="dynasty"],
+div[class*="achievement"], a[class*="achievement"],
+div[class*="showcase"], a[class*="showcase"],
+div[class*="beetle"], a[class*="beetle"],
+div[style*="background"], a[style*="background"] {
+    background: #17080a !important;
+    background-color: #17080a !important;
+    background-image: none !important;
+    color: #e6dfd8 !important;
+    border: 1px solid #5c161b !important;
+    box-shadow: none !important;
+}
+
+/* Текст внутри этих плашек (King Dynasty, Achievements и т.д.) */
+.den-feature h1, .den-feature h2, .den-feature h3, .den-feature h4,
+div[class*="feature"] h1, div[class*="feature"] h2, div[class*="feature"] h3,
+a[href*="dynasty"], a[href*="achievements"], a[href*="showcase"], a[href*="beetle"],
+a[href*="breeding"], a[href*="userlog"], a[href*="attack"], a[href*="settings"] {
+    background: linear-gradient(145deg, #240b0f, #140608) !important;
+    background-image: linear-gradient(145deg, #240b0f, #140608) !important;
+    color: #ff6a2b !important;
+    border: 1px solid #5c161b !important;
+    text-shadow: 0 0 6px rgba(217, 65, 17, 0.5) !important;
+    font-weight: 600 !important;
+    padding: 6px 10px !important;
+    display: block !important;
+}
