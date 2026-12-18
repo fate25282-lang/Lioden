@@ -1,26 +1,25 @@
 /* =========================================
-   ТЕМА: AAMON (Демонический бордо + изумруд)
+   ТЕМА: AAMON (Чёрно-огненная / Кровавое бордо)
    ========================================= */
 
 body {
-    background-color: #080607 !important;
+    background-color: #080506 !important;
     background-image: 
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23ff4d2e' stroke-width='1.2' stroke-opacity='0.09'%3E%3Cpath d='M110 10 C 125 45, 165 45, 180 20 C 165 65, 130 75, 110 110 C 90 75, 55 65, 40 20 C 55 45, 95 45, 110 10 Z'/%3E%3Cpath d='M110 210 C 125 175, 165 175, 180 200 C 165 155, 130 145, 110 110 C 90 145, 55 155, 40 200 C 55 175, 95 175, 110 210 Z'/%3E%3Cpath d='M10 110 C 45 95, 45 55, 20 40 C 65 55, 75 90, 110 110 C 75 130, 65 165, 20 180 C 45 165, 45 125, 10 110 Z'/%3E%3Cpath d='M210 110 C 175 95, 175 55, 200 40 C 155 55, 145 90, 110 110 C 145 130, 155 165, 200 180 C 175 165, 175 125, 210 110 Z'/%3E%3Ccircle cx='110' cy='110' r='22'/%3E%3Ccircle cx='110' cy='110' r='6'/%3E%3Cpath d='M110 88 L115 105 L132 110 L115 115 L110 132 L105 115 L88 110 L105 105 Z'/%3E%3C/g%3E%3C/svg%3E"),
-        linear-gradient(180deg, #33080e 0%, #1c0609 32%, #0c0708 70%, #060506 100%) !important;
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23ff4d2e' stroke-width='1.2' stroke-opacity='0.10'%3E%3Cpath d='M110 10 C 125 45, 165 45, 180 20 C 165 65, 130 75, 110 110 C 90 75, 55 65, 40 20 C 55 45, 95 45, 110 10 Z'/%3E%3Cpath d='M110 210 C 125 175, 165 175, 180 200 C 165 155, 130 145, 110 110 C 90 145, 55 155, 40 200 C 55 175, 95 175, 110 210 Z'/%3E%3Cpath d='M10 110 C 45 95, 45 55, 20 40 C 65 55, 75 90, 110 110 C 75 130, 65 165, 20 180 C 45 165, 45 125, 10 110 Z'/%3E%3Cpath d='M210 110 C 175 95, 175 55, 200 40 C 155 55, 145 90, 110 110 C 145 130, 155 165, 200 180 C 175 165, 175 125, 210 110 Z'/%3E%3Ccircle cx='110' cy='110' r='22'/%3E%3Ccircle cx='110' cy='110' r='6'/%3E%3Cpath d='M110 88 L115 105 L132 110 L115 115 L110 132 L105 115 L88 110 L105 105 Z'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(180deg, #2b060b 0%, #170407 35%, #0a0506 70%, #050404 100%) !important;
     background-repeat: repeat-x, no-repeat !important;
     background-position: top center, top center !important;
     background-attachment: scroll, fixed !important;
     color: #e6dfd8 !important;
 }
 
-h1 {
+h1, h2, h3 {
     color: #ff6a2b !important;
-    text-shadow: 0 0 14px rgba(217, 65, 17, 0.65) !important;
-    text-align: center !important;
+    text-shadow: 0 0 12px rgba(217, 65, 17, 0.6) !important;
 }
 
 a:link, a:visited, a:active {
-    color: #5c9476 !important;
+    color: #d96b43 !important;
     transition: 0.25s ease !important;
 }
 
@@ -39,7 +38,6 @@ a:hover {
     background: linear-gradient(90deg, #170609 0%, #330b12 50%, #170609 100%) !important;
     border: 1px solid #b8291c !important;
     border-radius: 6px !important;
-    box-shadow: 0 0 15px rgba(184, 41, 28, 0.25) !important;
 }
 
 .navbar-default .navbar-nav > li > a {
@@ -56,7 +54,6 @@ a:hover {
     background: rgba(16, 9, 10, 0.88) !important;
     border: 1px solid #451216 !important;
     border-radius: 8px !important;
-    box-shadow: 0 0 35px rgba(0, 0, 0, 0.9) !important;
 }
 
 .col-md-9 {
@@ -65,7 +62,7 @@ a:hover {
 
 .panel {
     background: rgba(22, 12, 14, 0.92) !important;
-    border: 1px solid #2d5a43 !important;
+    border: 1px solid #5c161b !important;
     border-radius: 6px !important;
 }
 
@@ -79,7 +76,7 @@ a:hover {
 }
 
 .progress-bar {
-    background: linear-gradient(90deg, #2d5a43, #c9341a) !important;
+    background: linear-gradient(90deg, #5c161b, #c9341a) !important;
 }
 
 .progress div {
@@ -93,7 +90,7 @@ a:hover {
 }
 
 .table th {
-    background: linear-gradient(90deg, #330b10, #162920) !important;
+    background: linear-gradient(90deg, #330b10, #21090c) !important;
     color: #ff6a2b !important;
     border-bottom: 1px solid #c9341a !important;
 }
@@ -111,35 +108,92 @@ a:hover {
 
 .table .bottom, .table tfoot td {
     background: #14090b !important;
-    border-top: 1px solid #2d5a43 !important;
+    border-top: 1px solid #5c161b !important;
 }
 
+/* ПЕЩЕРЫ, ПЛАШКИ, ДИНАСТИИ */
 .cave-grid, .mound-grid, .dynasty, .feature, .box {
-    background: linear-gradient(145deg, rgba(28, 11, 14, 0.94), rgba(13, 22, 18, 0.94)) !important;
-    border: 1px solid #2d5a43 !important;
+    background: linear-gradient(145deg, rgba(28, 11, 14, 0.94), rgba(16, 8, 10, 0.94)) !important;
+    border: 1px solid #5c161b !important;
     border-radius: 6px !important;
     color: #e6dfd8 !important;
     transition: 0.25s ease !important;
 }
 
-.cave-grid:hover, .mound-grid:hover, .dynasty:hover, .feature:hover {
+.cave-grid:hover, .mound-grid:hover, .dynasty:hover, .feature:hover, .box:hover {
     border-color: #ff6a2b !important;
-    box-shadow: 0 0 12px rgba(217, 65, 17, 0.4) !important;
+    box-shadow: 0 0 12px rgba(217, 65, 17, 0.45) !important;
 }
 
 .dynasty h3, .feature h3, .dynasty a, .feature a {
     color: #ff6a2b !important;
 }
 
+/* ЖЁСТКОЕ ПЕРЕКРЫТИЕ МЯТНЫХ ПЛАШЕК LIODEN */
+.btn, .btn-default, .btn-info, .btn-primary, .btn-success,
+a.btn, button.btn, input.btn,
+.dynasty, .feature, .box,
+.well, .list-group-item,
+.panel, .panel-heading, .panel-body,
+div[class*="panel"],
+a[href*="breeding"], a[href*="userlog"], a[href*="attack"], a[href*="settings"] {
+    background: linear-gradient(145deg, rgba(30, 12, 15, 0.95), rgba(14, 8, 10, 0.95)) !important;
+    background-color: #1a0b0e !important;
+    background-image: linear-gradient(145deg, rgba(30, 12, 15, 0.95), rgba(14, 8, 10, 0.95)) !important;
+    border: 1px solid #5c161b !important;
+    color: #e6dfd8 !important;
+    text-shadow: none !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6) !important;
+}
+
+.btn:hover, .btn-default:hover, .btn-info:hover, .btn-primary:hover,
+a.btn:hover, button.btn:hover, input.btn:hover,
+a[href*="breeding"]:hover, a[href*="userlog"]:hover, a[href*="attack"]:hover, a[href*="settings"]:hover {
+    background: linear-gradient(180deg, #c9341a, #6e1518) !important;
+    background-image: linear-gradient(180deg, #c9341a, #6e1518) !important;
+    border-color: #ff6a2b !important;
+    color: #fff !important;
+}
+
+/* ВАРИАНТ 1: затемнение/перекраска картинок Dynasty, Achievements, Showcase, Beetle Book */
+a[href*="dynasty"] img,
+a[href*="achievements"] img,
+a[href*="showcase"] img,
+a[href*="beetle"] img,
+.cave-grid img, .mound-grid img,
+.dynasty img, .feature img, .box img {
+    filter: brightness(0.55) contrast(1.15) sepia(0.35) hue-rotate(-25deg) saturate(2.2) !important;
+    border: 1px solid #5c161b !important;
+    border-radius: 5px !important;
+    opacity: 0.92 !important;
+    transition: 0.25s ease !important;
+}
+
+a[href*="dynasty"] img:hover,
+a[href*="achievements"] img:hover,
+a[href*="showcase"] img:hover,
+a[href*="beetle"] img:hover,
+.cave-grid img:hover, .mound-grid img:hover,
+.dynasty img:hover, .feature img:hover, .box img:hover {
+    filter: brightness(0.75) contrast(1.2) sepia(0.4) hue-rotate(-25deg) saturate(2.5) !important;
+    border-color: #ff6a2b !important;
+}
+
+/* Убираем мятную рамку у Showcase и подобных */
+.showcase, .dynasty, .feature, .box {
+    border-color: #5c161b !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6) !important;
+}
+
 .breadcrumb {
     background: rgba(24, 11, 13, 0.9) !important;
-    border: 1px solid #2d5a43 !important;
+    border: 1px solid #5c161b !important;
     color: #998e86 !important;
 }
 
 input, select, textarea, .form-control {
     background: #140b0c !important;
-    border: 1px solid #2d5a43 !important;
+    border: 1px solid #5c161b !important;
     color: #e6dfd8 !important;
 }
 
@@ -162,7 +216,7 @@ button:hover, input[type="submit"]:hover, .btn:hover {
 
 #fra_chatContainer {
     background: #0d0809 !important;
-    border: 1px solid #2d5a43 !important;
+    border: 1px solid #5c161b !important;
 }
 
 .s-chat-message:nth-child(even) {
@@ -170,7 +224,7 @@ button:hover, input[type="submit"]:hover, .btn:hover {
 }
 
 .s-chat-message:nth-child(odd) {
-    background: rgba(16, 26, 21, 0.55) !important;
+    background: rgba(22, 10, 12, 0.55) !important;
 }
 
 /* КАРТОЧКА ОПИСАНИЯ ПРАЙДА */
@@ -178,9 +232,9 @@ button:hover, input[type="submit"]:hover, .btn:hover {
     max-width: 520px;
     margin: 15px auto;
     padding: 18px 22px;
-    background: linear-gradient(145deg, rgba(34, 10, 14, 0.95), rgba(13, 22, 18, 0.95));
+    background: linear-gradient(145deg, rgba(34, 10, 14, 0.95), rgba(16, 8, 10, 0.95));
     border: 1px solid #c9341a;
-    border-left: 4px solid #2d5a43;
+    border-left: 4px solid #5c161b;
     border-radius: 8px;
     box-shadow: 0 0 20px rgba(201, 52, 26, 0.25);
     text-align: center;
@@ -193,10 +247,10 @@ button:hover, input[type="submit"]:hover, .btn:hover {
     display: inline-block;
     padding: 3px 10px;
     margin-bottom: 10px;
-    background: rgba(45, 90, 67, 0.35);
-    border: 1px solid #5c9476;
+    background: rgba(92, 22, 27, 0.45);
+    border: 1px solid #c9341a;
     border-radius: 4px;
-    color: #8cc4a6;
+    color: #ff8c66;
     font-weight: 700;
     font-size: 12px;
 }
