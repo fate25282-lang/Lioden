@@ -432,3 +432,47 @@ td, th {
     background-color: #1a0b0e !important;
     border-color: #5c161b !important;
 }
+
+/* =========================================
+   ХИРУРГИЧЕСКОЕ УНИЧТОЖЕНИЕ 5 МЯТНЫХ КОРОБОК ВНИЗУ
+   ========================================= */
+
+html body .main .col-md-9 .feature,
+html body .main .col-md-9 .dynasty,
+html body .main .col-md-9 .feature[style],
+html body .main .col-md-9 .dynasty[style],
+html body .main .col-md-9 .col-md-6 > div[style],
+html body .main .col-md-9 .col-xs-6 > div[style],
+html body .main .col-md-9 div.feature > div,
+html body .main .col-md-9 div.dynasty > div,
+html body .main .col-md-9 .feature a,
+html body .main .col-md-9 .dynasty a,
+html body .main .col-md-9 a[href*="dynasty.php"],
+html body .main .col-md-9 a[href*="former_pride.php"],
+html body .main .col-md-9 a[href*="achievements.php"],
+html body .main .col-md-9 a[href*="showcase.php"],
+html body .main .col-md-9 a[href*="beetle-book.php"] {
+    background: #1c090c !important;
+    background-color: #1c090c !important;
+    background-image: linear-gradient(145deg, #240b0f, #140608) !important;
+    border: 1px solid #5c161b !important;
+    border-radius: 6px !important;
+}
+
+html body .main .col-md-9 .row:has(a[href*="dynasty.php"]) > div,
+html body .main .col-md-9 .row:has(a[href*="dynasty.php"]) > div > div {
+    background: #1c090c !important;
+    background-color: #1c090c !important;
+    background-image: linear-gradient(145deg, #240b0f, #140608) !important;
+    border-color: #5c161b !important;
+}
+
+html body .main .col-md-9 .feature h3,
+html body .main .col-md-9 .dynasty h3,
+html body .main .col-md-9 .row:has(a[href*="dynasty.php"]) h3 {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    color: #ff6a2b !important;
+}
