@@ -1,0 +1,251 @@
+/* =========================================
+   ПЕЩЕРА №2: БАГРОВАЯ ЛУНА (Тёмно-багровый + обсидиан + лунное серебро)
+   ========================================= */
+
+@keyframes moonPulse {
+    0% {
+        border-color: #5c1a2a;
+        box-shadow: 0 0 10px rgba(140, 40, 60, 0.35), inset 0 0 10px rgba(180, 70, 90, 0.12);
+    }
+    50% {
+        border-color: #b84a5a;
+        box-shadow: 0 0 22px rgba(184, 74, 90, 0.65), inset 0 0 16px rgba(200, 100, 120, 0.25);
+    }
+    100% {
+        border-color: #5c1a2a;
+        box-shadow: 0 0 10px rgba(140, 40, 60, 0.35), inset 0 0 10px rgba(180, 70, 90, 0.12);
+    }
+}
+
+body {
+    background-color: #0a0507 !important;
+    background-image: 
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23b84a5a' stroke-width='1.6' stroke-opacity='0.45'%3E%3Cpath d='M110 10 C 125 45, 165 45, 180 20 C 165 65, 130 75, 110 110 C 90 75, 55 65, 40 20 C 55 45, 95 45, 110 10 Z'/%3E%3Cpath d='M110 210 C 125 175, 165 175, 180 200 C 165 155, 130 145, 110 110 C 90 145, 55 155, 40 200 C 55 175, 95 175, 110 210 Z'/%3E%3Cpath d='M10 110 C 45 95, 45 55, 20 40 C 65 55, 75 90, 110 110 C 75 130, 65 165, 20 180 C 45 165, 45 125, 10 110 Z'/%3E%3Cpath d='M210 110 C 175 95, 175 55, 200 40 C 155 55, 145 90, 110 110 C 145 130, 155 165, 200 180 C 175 165, 175 125, 210 110 Z'/%3E%3Ccircle cx='110' cy='110' r='22'/%3E%3Ccircle cx='110' cy='110' r='6'/%3E%3Cpath d='M110 88 L115 105 L132 110 L115 115 L110 132 L105 115 L88 110 L105 105 Z'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(180deg, #2b0710 0%, #150408 35%, #0a0507 70%, #050304 100%) !important;
+    background-repeat: repeat-x, no-repeat !important;
+    background-position: top center, top center !important;
+    background-attachment: scroll, fixed !important;
+    color: #e6dfd8 !important;
+}
+
+h1, h2, h3 {
+    color: #d98a9a !important;
+    text-shadow: 0 0 12px rgba(180, 74, 90, 0.6) !important;
+}
+
+a:link, a:visited, a:active {
+    color: #c98a96 !important;
+    transition: 0.25s ease !important;
+}
+
+a:hover {
+    color: #ffb3c1 !important;
+    text-shadow: 0 0 8px rgba(184, 74, 90, 0.6) !important;
+    text-decoration: none !important;
+}
+
+.topbar {
+    background: rgba(14, 5, 7, 0.94) !important;
+    border-bottom: 1px solid #4a1520 !important;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #170609 0%, #2e0a12 50%, #170609 100%) !important;
+    border: 1px solid #8a2a3a !important;
+    border-radius: 6px !important;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: #e6dfd8 !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > .active > a {
+    background: rgba(184, 74, 90, 0.22) !important;
+    color: #ffb3c1 !important;
+}
+
+.main {
+    background: rgba(16, 9, 10, 0.90) !important;
+    border: 1px solid #3a0f18 !important;
+    border-radius: 8px !important;
+}
+
+.col-md-9 {
+    background: transparent !important;
+}
+
+.breadcrumb {
+    background: rgba(20, 8, 10, 0.92) !important;
+    border: 1px solid #4a1520 !important;
+    color: #a89592 !important;
+}
+
+.breadcrumb a:link, .breadcrumb a:visited {
+    color: #c99b93 !important;
+}
+
+.breadcrumb a:hover {
+    color: #ffb3c1 !important;
+}
+
+/* =========================================
+   ЗАМЕНА БОЛЬШОЙ КАРТИНКИ ПЕЩЕРЫ НА КРОВАВЫЕ СКАЛЫ + ЛУНУ
+   ========================================= */
+
+img[src*="caves/"],
+img[src*="cave_"],
+.col-md-9 > div > img,
+.col-md-9 center img,
+#lion_image {
+    content: url("https://i.postimg.cc/KjSqDPg3/937f44e56d693051cdf761189570d94f.jpg") !important;
+    width: 100% !important;
+    max-width: 600px !important;
+    height: 320px !important;
+    object-fit: cover !important;
+    object-position: center 30% !important;
+    border: 2px solid #4a1520 !important;
+    border-radius: 8px 8px 0 0 !important;
+    box-shadow: 0 0 22px rgba(0, 0, 0, 0.9) !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Подпись "Featured Lion" под картинкой */
+.featured-lion,
+div:has(> img[src*="caves/"]) > div,
+div:has(> #lion_image) > div,
+.col-md-9 center div[style*="background"] {
+    background: linear-gradient(90deg, #2b090e, #1a0609) !important;
+    background-color: #21070b !important;
+    border: 1px solid #4a1520 !important;
+    border-top: none !important;
+    color: #d98a9a !important;
+    border-radius: 0 0 8px 8px !important;
+    padding: 6px !important;
+}
+
+/* =========================================
+   ПУЛЬСИРУЮЩАЯ РАМКА ДЛЯ ОПИСАНИЯ ПЕЩЕРЫ
+   ========================================= */
+
+.cave-desc-box {
+    max-width: 600px;
+    margin: 14px auto;
+    padding: 14px 18px;
+    background: linear-gradient(145deg, rgba(30, 10, 13, 0.94), rgba(14, 6, 8, 0.96));
+    border: 1.5px solid #8a2a3a;
+    border-radius: 8px;
+    color: #e6dfd8;
+    text-align: left;
+    line-height: 1.55;
+    box-shadow: 
+        0 0 25px rgba(184, 74, 90, 0.35),
+        0 0 60px rgba(140, 40, 60, 0.18),
+        inset 0 0 35px rgba(184, 74, 90, 0.15);
+    animation: moonPulse 3.5s infinite ease-in-out;
+}
+
+/* Боковые панели */
+.panel, .well, .list-group-item,
+.panel-heading, .panel-body, div[class*="panel"] {
+    background: linear-gradient(145deg, rgba(30, 12, 15, 0.95), rgba(14, 8, 10, 0.95)) !important;
+    background-color: #1a0b0e !important;
+    border: 1px solid #4a1520 !important;
+    color: #e6dfd8 !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6) !important;
+}
+
+.progress {
+    background: #140c0d !important;
+    border: 1px solid #331c1f !important;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #4a1520, #b84a5a) !important;
+}
+
+.progress div {
+    color: #ffffff !important;
+    text-shadow: 1px 1px 2px #000 !important;
+}
+
+/* ТАБЛИЦЫ */
+.table, table.table {
+    background: rgba(15, 8, 9, 0.88) !important;
+    border: 1px solid #4a1520 !important;
+}
+
+.table th, table.table th, tr.top td, td.top, .table .top {
+    background: linear-gradient(90deg, #2b0a10, #1a0608) !important;
+    background-color: #2b090e !important;
+    color: #d98a9a !important;
+    border-bottom: 1px solid #8a2a3a !important;
+    border-color: #4a1520 !important;
+}
+
+.table td, table.table td,
+.table-striped > tbody > tr:nth-of-type(odd),
+.table-striped > tbody > tr:nth-of-type(even) {
+    background: rgba(18, 10, 11, 0.82) !important;
+    border-color: #2b1518 !important;
+    color: #e6dfd8 !important;
+}
+
+.table .left, td.left {
+    background: rgba(34, 15, 18, 0.88) !important;
+    color: #d9b8b4 !important;
+}
+
+.table .right, td.right {
+    background: rgba(20, 8, 10, 0.88) !important;
+    color: #e6dfd8 !important;
+}
+
+.table .bottom, .table tfoot td, tr.bottom td, td.bottom {
+    background: #14090b !important;
+    border-top: 1px solid #4a1520 !important;
+}
+
+/* ПОЛЯ ВВОДА И КНОПКИ */
+input, select, textarea, .form-control {
+    background: #140b0c !important;
+    border: 1px solid #4a1520 !important;
+    color: #e6dfd8 !important;
+}
+
+button, input[type="submit"], .btn, .btn-default, a.btn {
+    background: linear-gradient(180deg, #3a0f18, #1f0508) !important;
+    border: 1px solid #8a2a3a !important;
+    color: #e6dfd8 !important;
+    transition: 0.25s ease !important;
+}
+
+button:hover, input[type="submit"]:hover, .btn:hover, .btn-default:hover, a.btn:hover {
+    background: linear-gradient(180deg, #b84a5a, #5c1a2a) !important;
+    border-color: #d98a9a !important;
+    color: #ffffff !important;
+}
+
+/* УВЕДОМЛЕНИЯ */
+.alert, .alert-success, .alert-info, .alert-warning, .alert-danger {
+    background: linear-gradient(145deg, #240b0f, #120609) !important;
+    background-color: #1c090c !important;
+    border: 1px solid #4a1520 !important;
+    border-left: 4px solid #b84a5a !important;
+    color: #d98a9a !important;
+}
+
+/* ЧАТ */
+#fra_chatContainer {
+    background: #0d0809 !important;
+    border: 1px solid #4a1520 !important;
+}
+
+.s-chat-message:nth-child(even) {
+    background: rgba(28, 15, 17, 0.6) !important;
+}
+
+.s-chat-message:nth-child(odd) {
+    background: rgba(22, 10, 12, 0.55) !important;
+}
