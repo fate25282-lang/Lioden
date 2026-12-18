@@ -1,0 +1,224 @@
+/* =========================================
+   ПЕЩЕРА №1: ЗАТМЕНИЕ (Чёрно-алый неон)
+   ========================================= */
+
+@keyframes eclipsePulse {
+    0% {
+        border-color: #6e1418;
+        box-shadow: 0 0 10px rgba(201, 42, 28, 0.35), inset 0 0 12px rgba(255, 85, 51, 0.12);
+    }
+    50% {
+        border-color: #ff6242;
+        box-shadow: 0 0 22px rgba(255, 98, 66, 0.65), inset 0 0 18px rgba(255, 98, 66, 0.25);
+    }
+    100% {
+        border-color: #6e1418;
+        box-shadow: 0 0 10px rgba(201, 42, 28, 0.35), inset 0 0 12px rgba(255, 85, 51, 0.12);
+    }
+}
+
+body {
+    background-color: #070203 !important;
+    background-image: 
+        linear-gradient(180deg, rgba(10, 2, 3, 0.45) 0%, rgba(7, 2, 3, 0.78) 60%, rgba(5, 1, 2, 0.92) 100%),
+        url("https://i.postimg.cc/CKN6RXKj/e8e0d7270f21280e83c514ffe7521b34.jpg") !important;
+    background-size: cover, cover !important;
+    background-position: center center, center 25% !important;
+    background-attachment: fixed, fixed !important;
+    background-repeat: no-repeat, no-repeat !important;
+    color: #ede4e2 !important;
+}
+
+h1, h2, h3 {
+    color: #ff6e52 !important;
+    text-shadow: 0 0 14px rgba(255, 82, 48, 0.65) !important;
+}
+
+a:link, a:visited, a:active {
+    color: #e87258 !important;
+    transition: 0.25s ease !important;
+}
+
+a:hover {
+    color: #ff9c85 !important;
+    text-shadow: 0 0 10px rgba(255, 98, 66, 0.75) !important;
+    text-decoration: none !important;
+}
+
+/* ВЕРХНЯЯ ПАНЕЛЬ И НАВИГАЦИЯ */
+.topbar {
+    background: rgba(12, 3, 4, 0.92) !important;
+    border-bottom: 1px solid #6e1418 !important;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #120305 0%, #2e070c 50%, #120305 100%) !important;
+    border: 1px solid #c92a1c !important;
+    border-radius: 6px !important;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: #ede4e2 !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > .active > a {
+    background: rgba(255, 82, 48, 0.2) !important;
+    color: #ff6e52 !important;
+}
+
+/* ОСНОВНОЙ КОНТЕЙНЕР ПЕЩЕРЫ */
+.main {
+    background: rgba(12, 4, 6, 0.84) !important;
+    border: 1px solid #591115 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.85) !important;
+}
+
+.col-md-9 {
+    background: transparent !important;
+}
+
+.breadcrumb {
+    background: rgba(20, 6, 8, 0.88) !important;
+    border: 1px solid #591115 !important;
+    color: #a89592 !important;
+}
+
+/* ПОРТРЕТ ГЛАВНОГО ЛЬВА ПЕЩЕРЫ */
+#lion_image,
+.featured-lion img {
+    position: relative !important;
+    border: 2px solid #8a191f !important;
+    border-radius: 8px !important;
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.95) !important;
+    overflow: hidden !important;
+}
+
+#lion_image::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    border: 1px solid rgba(255, 110, 82, 0.4) !important;
+    border-radius: 6px !important;
+    box-shadow: inset 0 0 28px 6px rgba(10, 2, 3, 0.92) !important;
+    pointer-events: none !important;
+}
+
+/* ПЕРЕЛИВАЮЩАЯСЯ ОГНЕННАЯ РАМКА ДЛЯ ОПИСАНИЯ ПЕЩЕРЫ */
+.panel,
+.well,
+div[style*="background"]:has(br),
+.col-md-9 > div.panel-default {
+    background: linear-gradient(145deg, rgba(24, 6, 9, 0.92), rgba(10, 3, 5, 0.95)) !important;
+    border: 1.5px solid #c92a1c !important;
+    border-radius: 8px !important;
+    color: #ede4e2 !important;
+    animation: eclipsePulse 3.5s infinite ease-in-out !important;
+}
+
+.panel-body {
+    background: transparent !important;
+    color: #ede4e2 !important;
+}
+
+/* ТАБЛИЦЫ ЛЬВОВ, CAVE STATS И CAVE SETTINGS */
+.table,
+table.table {
+    background: rgba(13, 4, 6, 0.9) !important;
+    border: 1px solid #6e1418 !important;
+    border-radius: 6px !important;
+}
+
+.table th,
+table.table th,
+tr.top td,
+td.top,
+.table .top {
+    background: linear-gradient(90deg, #33080d, #1c0508) !important;
+    background-color: #29070b !important;
+    color: #ff6e52 !important;
+    border-bottom: 1px solid #c92a1c !important;
+    border-color: #6e1418 !important;
+    text-shadow: 0 0 8px rgba(255, 82, 48, 0.5) !important;
+}
+
+.table td,
+table.table td,
+.table-striped > tbody > tr:nth-of-type(odd),
+.table-striped > tbody > tr:nth-of-type(even) {
+    background: rgba(18, 6, 8, 0.85) !important;
+    background-color: rgba(18, 6, 8, 0.85) !important;
+    border-color: #360c10 !important;
+    color: #ede4e2 !important;
+}
+
+.table .left,
+td.left {
+    background: rgba(31, 9, 12, 0.92) !important;
+    background-color: #1f090c !important;
+    color: #e3c3be !important;
+}
+
+.table .right,
+td.right {
+    background: rgba(20, 6, 9, 0.92) !important;
+    background-color: #140609 !important;
+    color: #ede4e2 !important;
+}
+
+.table .bottom,
+.table tfoot td,
+tr.bottom td,
+td.bottom {
+    background: #140406 !important;
+    background-color: #140406 !important;
+    border-top: 1px solid #6e1418 !important;
+}
+
+/* ПОЛЯ ВВОДА, ВЫПАДАЮЩИЕ СПИСКИ И КНОПКИ */
+input, select, textarea, .form-control {
+    background: #120406 !important;
+    border: 1px solid #6e1418 !important;
+    color: #ede4e2 !important;
+    border-radius: 4px !important;
+}
+
+button, input[type="submit"], .btn, .btn-default, a.btn {
+    background: linear-gradient(180deg, #470d13, #210508) !important;
+    background-color: #33090d !important;
+    border: 1px solid #c92a1c !important;
+    color: #ff8c75 !important;
+    text-shadow: none !important;
+    transition: 0.25s ease !important;
+}
+
+button:hover, input[type="submit"]:hover, .btn:hover, .btn-default:hover, a.btn:hover {
+    background: linear-gradient(180deg, #c92a1c, #6e1418) !important;
+    border-color: #ff6e52 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 12px rgba(255, 98, 66, 0.5) !important;
+}
+
+/* СИСТЕМНЫЕ УВЕДОМЛЕНИЯ */
+.alert, .alert-success, .alert-info, .alert-warning, .alert-danger {
+    background: linear-gradient(145deg, #24060a, #120305) !important;
+    background-color: #1c0508 !important;
+    border: 1px solid #6e1418 !important;
+    border-left: 4px solid #ff6242 !important;
+    color: #ff8c75 !important;
+}
+
+/* ЧАТ ВНИЗУ СТРАНИЦЫ */
+#fra_chatContainer {
+    background: #0b0304 !important;
+    border: 1px solid #6e1418 !important;
+}
+
+.s-chat-message:nth-child(even) {
+    background: rgba(26, 8, 11, 0.65) !important;
+}
+
+.s-chat-message:nth-child(odd) {
+    background: rgba(18, 5, 7, 0.6) !important;
+}
